@@ -244,14 +244,38 @@ def nifty500_symbols():
     return load_watchlist().get("universe", [])
 
 
-def fetch_many(symbols, workers=8):
-    """Parallel fetch with retry on rate-limit."""
+def candles_5m(candles):
+    """Aaj ki 1-min candles ko 5-min mein compress: [HHMM, open, high, low, close]."""
+    today = [c for c in candles if c["t"].date() == now_ist().date()]
+    out, cur = [], None
+    for c in today:
+        key = c["t"].strftime("%H") + "%02d" % (c["t"].minute // 5 * 5)
+        if cur is None or cur[0] != key:
+            if cur:
+                out.append(cur)
+            cur = [key, round(c["o"], 2), round(c["h"], 2), round(c["l"], 2), round(c["c"], 2)]
+        else:
+            cur[2] = max(cur[2], round(c["h"], 2))
+            cur[3] = min(cur[3], round(c["l"], 2))
+            cur[4] = round(c["c"], 2)
+    if cur:
+        out.append(cur)
+    return out
+
+
+def fetch_many(symbols, workers=8, candle_dir=None):
+    """Parallel fetch with retry on rate-limit. candle_dir diya toh har stock ki 5-min candles bhi save."""
     from concurrent.futures import ThreadPoolExecutor
 
     def one(s):
         for attempt in range(3):
             try:
-                return s, summarize(s, fetch(s))
+                d = fetch(s)
+                if candle_dir:
+                    fname = s.replace("^", "IDX_").replace("&", "_") + ".json"
+                    with open(os.path.join(candle_dir, fname), "w") as f:
+                        json.dump({"symbol": s, "prev_close": d["prev_close"], "c5": candles_5m(d["candles"])}, f, separators=(",", ":"))
+                return s, summarize(s, d)
             except requests.HTTPError as e:
                 if e.response is not None and e.response.status_code == 429:
                     time.sleep(3 * (attempt + 1))
@@ -267,7 +291,11 @@ def fetch_many(symbols, workers=8):
 
 def universe_snapshot(symbols, label):
     now = now_ist()
-    data = fetch_many(symbols)
+    candle_dir = None
+    if label == "eod":
+        candle_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "live", now.strftime("%Y-%m-%d"), "candles")
+        os.makedirs(candle_dir, exist_ok=True)
+    data = fetch_many(symbols, candle_dir=candle_dir)
     ok = sum(1 for v in data.values() if "error" not in v)
     snap = {"taken_at": now.strftime("%Y-%m-%d %H:%M:%S IST"), "count": len(symbols), "ok": ok, "stocks": data}
     base = os.path.join(os.path.dirname(os.path.abspath(__file__)), "live")
@@ -366,9 +394,8 @@ def run_eod():
         except Exception as e:
             lines.append(f"[PAPER] {p['symbol']}: data nahi mila ({e})")
     snapshot(all_symbols(), {"type": "eod"})
-    u = nifty500_symbols()
-    if u:
-        universe_snapshot(u, "eod")
+    u = list(dict.fromkeys(all_symbols() + nifty500_symbols()))
+    universe_snapshot(u, "eod")
     if lines:
         send("Market close summary\n" + "\n".join(lines))
 
