@@ -1,0 +1,43 @@
+name: Market Alerts
+
+on:
+  schedule:
+    # Mon-Fri 9:00 IST (03:30 UTC): live prices 9:16 se 9:50 tak har minute
+    - cron: "30 3 * * 1-5"
+    # Mon-Fri 3:40 PM IST (10:10 UTC): paper trade summary
+    - cron: "10 10 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "live / eod / test"
+        default: "test"
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name "market-bot"
+          git config user.email "market-bot@users.noreply.github.com"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Run tracker
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            MODE="${{ github.event.inputs.mode }}"
+          elif [ "${{ github.event.schedule }}" = "10 10 * * 1-5" ]; then
+            MODE="eod"
+          else
+            MODE="live"
+          fi
+          python tracker.py "$MODE"

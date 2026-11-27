@@ -1,0 +1,17 @@
+{
+  "intraday": [
+    { "symbol": "DLF", "bias": "BUY" },
+    { "symbol": "ASIANPAINT", "bias": "SELL" }
+  ],
+  "track": ["IDFCFIRSTB", "ITC", "NTPC"],
+  "paper": [
+    {
+      "symbol": "CUMMINSIND",
+      "entry": 4205.50,
+      "qty": 2,
+      "sl": 3880,
+      "target": 4600,
+      "start": "2026-11-27"
+    }
+  ]
+}
