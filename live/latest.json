@@ -1,0 +1,54 @@
+{
+ "taken_at": "2026-11-28 02:52:00 IST",
+ "stocks": {
+  "^NSEI": {
+   "price": 25607.2,
+   "price_time": "15:31:37",
+   "prev_close": 25819.2,
+   "chg_pct": -0.82
+  },
+  "^NSEBANK": {
+   "price": 63040.9,
+   "price_time": "15:31:37",
+   "prev_close": 63703.2,
+   "chg_pct": -1.04
+  },
+  "DLF": {
+   "price": 805.45,
+   "price_time": "15:29:16",
+   "prev_close": 807.8,
+   "chg_pct": -0.29
+  },
+  "ASIANPAINT": {
+   "price": 2532.6,
+   "price_time": "15:29:10",
+   "prev_close": 2543.0,
+   "chg_pct": -0.41
+  },
+  "CUMMINSIND": {
+   "price": 4205.5,
+   "price_time": "15:29:16",
+   "prev_close": 4100.9,
+   "chg_pct": 2.55
+  },
+  "IDFCFIRSTB": {
+   "price": 86.8,
+   "price_time": "15:29:16",
+   "prev_close": 86.71,
+   "chg_pct": 0.1
+  },
+  "ITC": {
+   "price": 304.7,
+   "price_time": "15:29:15",
+   "prev_close": 307.0,
+   "chg_pct": -0.75
+  },
+  "NTPC": {
+   "price": 319.75,
+   "price_time": "15:29:16",
+   "prev_close": 320.25,
+   "chg_pct": -0.16
+  }
+ },
+ "type": "eod"
+}
