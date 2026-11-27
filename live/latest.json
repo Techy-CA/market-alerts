@@ -1,5 +1,5 @@
 {
- "taken_at": "2026-11-28 02:59:07 IST",
+ "taken_at": "2026-11-28 03:16:20 IST",
  "stocks": {
   "^NSEI": {
    "price": 25607.2,
@@ -163,8 +163,11 @@
    "prev_close": 3487.5,
    "chg_pct": -1.08
   },
-  "TATAMOTORS": {
-   "error": "404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/TATAMOTORS.NS?interval=1m&range=1"
+  "TMPV": {
+   "price": 258.0,
+   "price_time": "15:29:17",
+   "prev_close": 262.0,
+   "chg_pct": -1.53
   },
   "BAJAJ-AUTO": {
    "price": 10485.0,
