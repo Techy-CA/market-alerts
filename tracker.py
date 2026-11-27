@@ -210,6 +210,76 @@ def git_push(msg):
     )
 
 
+UNIVERSE_TIMES = {"0920", "0931", "0938", "0945"}
+NIFTY500_URLS = [
+    "https://archives.nseindia.com/content/indices/ind_nifty500list.csv",
+    "https://niftyindices.com/IndexConstituent/ind_nifty500list.csv",
+]
+
+
+def nifty500_symbols():
+    """Nifty 500 list: pehle repo ki nifty500.csv, phir NSE se download, phir watchlist.json ka 'universe'."""
+    local = os.path.join(os.path.dirname(os.path.abspath(__file__)), "nifty500.csv")
+    if os.path.exists(local):
+        with open(local) as f:
+            lines = f.read().strip().splitlines()
+        head = [h.strip().lower() for h in lines[0].split(",")]
+        if "symbol" in head:
+            i = head.index("symbol")
+            syms = [ln.split(",")[i].strip() for ln in lines[1:] if ln.strip()]
+            if syms:
+                return syms
+    for url in NIFTY500_URLS:
+        try:
+            r = requests.get(url, headers=HEADERS, timeout=20)
+            r.raise_for_status()
+            lines = r.text.strip().splitlines()
+            head = [h.strip().lower() for h in lines[0].split(",")]
+            i = head.index("symbol")
+            syms = [ln.split(",")[i].strip() for ln in lines[1:] if ln.strip()]
+            if len(syms) > 400:
+                return syms
+        except Exception as e:
+            print("Nifty500 list error:", url, e)
+    return load_watchlist().get("universe", [])
+
+
+def fetch_many(symbols, workers=8):
+    """Parallel fetch with retry on rate-limit."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    def one(s):
+        for attempt in range(3):
+            try:
+                return s, summarize(s, fetch(s))
+            except requests.HTTPError as e:
+                if e.response is not None and e.response.status_code == 429:
+                    time.sleep(3 * (attempt + 1))
+                    continue
+                return s, {"error": str(e)[:80]}
+            except Exception as e:
+                return s, {"error": str(e)[:80]}
+        return s, {"error": "rate limited"}
+
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        return dict(ex.map(one, symbols))
+
+
+def universe_snapshot(symbols, label):
+    now = now_ist()
+    data = fetch_many(symbols)
+    ok = sum(1 for v in data.values() if "error" not in v)
+    snap = {"taken_at": now.strftime("%Y-%m-%d %H:%M:%S IST"), "count": len(symbols), "ok": ok, "stocks": data}
+    base = os.path.join(os.path.dirname(os.path.abspath(__file__)), "live")
+    day_dir = os.path.join(base, now.strftime("%Y-%m-%d"))
+    os.makedirs(day_dir, exist_ok=True)
+    for path in (os.path.join(day_dir, f"universe_{label}.json"), os.path.join(base, "universe.json")):
+        with open(path, "w") as f:
+            json.dump(snap, f, separators=(",", ":"))
+    git_push(f"universe {label} ({ok}/{len(symbols)})")
+    print(f"Universe {label}: {ok}/{len(symbols)} ok")
+
+
 def all_symbols():
     data = load_watchlist()
     syms = ["^NSEI", "^NSEBANK"]
@@ -240,9 +310,16 @@ def run_live():
         send("Live tracking shuru. Watchlist: " + ", ".join(f"{i['symbol']} ({i['bias']})" for i in wl))
 
     syms = all_symbols()
+    universe = nifty500_symbols()
+    done_universe = set()
     while now_ist() < end:
         now = now_ist()
         snap = snapshot(syms, {"triggered": state["triggered"]})
+        label = now.strftime("%H%M")
+        due = [t for t in UNIVERSE_TIMES if t <= label and t not in done_universe]
+        if universe and due:
+            done_universe.update(due)
+            universe_snapshot(universe, label)
         n = snap["stocks"].get("^NSEI", {})
         nifty_chg = n.get("chg_pct")
         for item in wl:
@@ -289,6 +366,9 @@ def run_eod():
         except Exception as e:
             lines.append(f"[PAPER] {p['symbol']}: data nahi mila ({e})")
     snapshot(all_symbols(), {"type": "eod"})
+    u = nifty500_symbols()
+    if u:
+        universe_snapshot(u, "eod")
     if lines:
         send("Market close summary\n" + "\n".join(lines))
 
