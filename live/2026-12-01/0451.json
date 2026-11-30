@@ -1,0 +1,288 @@
+{
+ "taken_at": "2026-12-01 04:51:57 IST",
+ "stocks": {
+  "^NSEI": {
+   "price": 26150.55,
+   "price_time": "15:31:09",
+   "prev_close": 25607.2,
+   "chg_pct": 2.12
+  },
+  "^NSEBANK": {
+   "price": 64787.15,
+   "price_time": "15:31:09",
+   "prev_close": 63040.9,
+   "chg_pct": 2.77
+  },
+  "DLF": {
+   "price": 810.0,
+   "price_time": "15:29:37",
+   "prev_close": 805.45,
+   "chg_pct": 0.56
+  },
+  "ASIANPAINT": {
+   "price": 2546.1,
+   "price_time": "15:29:33",
+   "prev_close": 2532.6,
+   "chg_pct": 0.53
+  },
+  "CUMMINSIND": {
+   "price": 4283.8,
+   "price_time": "15:29:41",
+   "prev_close": 4205.5,
+   "chg_pct": 1.86
+  },
+  "IDFCFIRSTB": {
+   "price": 88.97,
+   "price_time": "15:29:37",
+   "prev_close": 86.8,
+   "chg_pct": 2.5
+  },
+  "ITC": {
+   "price": 310.55,
+   "price_time": "15:29:38",
+   "prev_close": 304.7,
+   "chg_pct": 1.92
+  },
+  "NTPC": {
+   "price": 335.35,
+   "price_time": "15:29:33",
+   "prev_close": 319.75,
+   "chg_pct": 4.88
+  },
+  "RELIANCE": {
+   "price": 1383.4,
+   "price_time": "15:29:33",
+   "prev_close": 1382.6,
+   "chg_pct": 0.06
+  },
+  "HDFCBANK": {
+   "price": 874.3,
+   "price_time": "15:29:34",
+   "prev_close": 857.25,
+   "chg_pct": 1.99
+  },
+  "ICICIBANK": {
+   "price": 1685.1,
+   "price_time": "15:29:34",
+   "prev_close": 1593.4,
+   "chg_pct": 5.75
+  },
+  "SBIN": {
+   "price": 1164.5,
+   "price_time": "15:29:34",
+   "prev_close": 1123.9,
+   "chg_pct": 3.61
+  },
+  "AXISBANK": {
+   "price": 1391.0,
+   "price_time": "15:29:33",
+   "prev_close": 1380.1,
+   "chg_pct": 0.79
+  },
+  "KOTAKBANK": {
+   "price": 511.55,
+   "price_time": "15:29:36",
+   "prev_close": 500.0,
+   "chg_pct": 2.31
+  },
+  "BAJFINANCE": {
+   "price": 1097.45,
+   "price_time": "15:29:40",
+   "prev_close": 1080.0,
+   "chg_pct": 1.62
+  },
+  "SHRIRAMFIN": {
+   "price": 939.4,
+   "price_time": "15:29:36",
+   "prev_close": 923.5,
+   "chg_pct": 1.72
+  },
+  "TCS": {
+   "price": 2600.2,
+   "price_time": "15:29:34",
+   "prev_close": 2572.5,
+   "chg_pct": 1.08
+  },
+  "INFY": {
+   "price": 1184.4,
+   "price_time": "15:29:37",
+   "prev_close": 1151.3,
+   "chg_pct": 2.88
+  },
+  "HCLTECH": {
+   "price": 1434.8,
+   "price_time": "15:29:33",
+   "prev_close": 1424.1,
+   "chg_pct": 0.75
+  },
+  "WIPRO": {
+   "price": 193.56,
+   "price_time": "15:29:33",
+   "prev_close": 192.1,
+   "chg_pct": 0.76
+  },
+  "TECHM": {
+   "price": 950.5,
+   "price_time": "15:29:38",
+   "prev_close": 907.0,
+   "chg_pct": 4.8
+  },
+  "LT": {
+   "price": 4200.0,
+   "price_time": "15:29:33",
+   "prev_close": 4108.5,
+   "chg_pct": 2.23
+  },
+  "BHARTIARTL": {
+   "price": 2146.3,
+   "price_time": "15:29:33",
+   "prev_close": 2067.9,
+   "chg_pct": 3.79
+  },
+  "HINDUNILVR": {
+   "price": 2146.7,
+   "price_time": "15:29:33",
+   "prev_close": 2117.2,
+   "chg_pct": 1.39
+  },
+  "TITAN": {
+   "price": 4715.0,
+   "price_time": "15:29:36",
+   "prev_close": 4675.3,
+   "chg_pct": 0.85
+  },
+  "MARUTI": {
+   "price": 13880.0,
+   "price_time": "15:29:33",
+   "prev_close": 13765.0,
+   "chg_pct": 0.84
+  },
+  "M&M": {
+   "price": 3500.0,
+   "price_time": "15:29:33",
+   "prev_close": 3450.0,
+   "chg_pct": 1.45
+  },
+  "TMPV": {
+   "price": 260.85,
+   "price_time": "15:29:33",
+   "prev_close": 258.0,
+   "chg_pct": 1.1
+  },
+  "BAJAJ-AUTO": {
+   "price": 10550.0,
+   "price_time": "15:29:34",
+   "prev_close": 10485.0,
+   "chg_pct": 0.62
+  },
+  "SUNPHARMA": {
+   "price": 1970.0,
+   "price_time": "15:29:37",
+   "prev_close": 1899.9,
+   "chg_pct": 3.69
+  },
+  "CIPLA": {
+   "price": 1455.3,
+   "price_time": "15:29:39",
+   "prev_close": 1439.9,
+   "chg_pct": 1.07
+  },
+  "DRREDDY": {
+   "price": 1366.9,
+   "price_time": "15:29:36",
+   "prev_close": 1381.7,
+   "chg_pct": -1.07
+  },
+  "TATASTEEL": {
+   "price": 165.75,
+   "price_time": "15:29:36",
+   "prev_close": 163.94,
+   "chg_pct": 1.1
+  },
+  "JSWSTEEL": {
+   "price": 1332.4,
+   "price_time": "15:29:33",
+   "prev_close": 1321.2,
+   "chg_pct": 0.85
+  },
+  "HINDALCO": {
+   "price": 927.3,
+   "price_time": "15:29:37",
+   "prev_close": 923.0,
+   "chg_pct": 0.47
+  },
+  "VEDL": {
+   "price": 243.18,
+   "price_time": "15:29:33",
+   "prev_close": 245.31,
+   "chg_pct": -0.87
+  },
+  "COALINDIA": {
+   "price": 390.95,
+   "price_time": "15:29:34",
+   "prev_close": 388.85,
+   "chg_pct": 0.54
+  },
+  "ONGC": {
+   "price": 223.4,
+   "price_time": "15:29:36",
+   "prev_close": 224.31,
+   "chg_pct": -0.41
+  },
+  "POWERGRID": {
+   "price": 279.75,
+   "price_time": "15:29:36",
+   "prev_close": 268.2,
+   "chg_pct": 4.31
+  },
+  "ADANIENT": {
+   "price": 2639.1,
+   "price_time": "15:29:33",
+   "prev_close": 2640.4,
+   "chg_pct": -0.05
+  },
+  "ADANIPORTS": {
+   "price": 1854.0,
+   "price_time": "15:29:34",
+   "prev_close": 1880.0,
+   "chg_pct": -1.38
+  },
+  "ULTRACEMCO": {
+   "price": 12817.0,
+   "price_time": "15:29:36",
+   "prev_close": 12578.0,
+   "chg_pct": 1.9
+  },
+  "BEL": {
+   "price": 410.65,
+   "price_time": "15:29:33",
+   "prev_close": 411.45,
+   "chg_pct": -0.19
+  },
+  "HAL": {
+   "price": 5274.2,
+   "price_time": "15:29:36",
+   "prev_close": 5074.0,
+   "chg_pct": 3.95
+  },
+  "TRENT": {
+   "price": 3309.0,
+   "price_time": "15:29:38",
+   "prev_close": 3273.0,
+   "chg_pct": 1.1
+  },
+  "INDIGO": {
+   "price": 5644.1,
+   "price_time": "15:29:40",
+   "prev_close": 5659.6,
+   "chg_pct": -0.27
+  },
+  "ZYDUSLIFE": {
+   "price": 1177.4,
+   "price_time": "15:29:37",
+   "prev_close": 1156.9,
+   "chg_pct": 1.77
+  }
+ },
+ "type": "eod"
+}
