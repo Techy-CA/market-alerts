@@ -1,287 +1,522 @@
 {
- "taken_at": "2026-12-12 08:47:36 IST",
+ "taken_at": "2026-12-15 13:05:19 IST",
  "stocks": {
   "^NSEI": {
-   "price": 25921.8,
-   "price_time": "15:41:01",
-   "prev_close": 25963.3,
-   "chg_pct": -0.16
+   "price": 25948.5,
+   "price_time": "13:05:18",
+   "prev_close": 25931.5,
+   "chg_pct": 0.07,
+   "day_open": 26017.2,
+   "day_high": 26049.4,
+   "day_low": 25815.45,
+   "or_high": 26049.4,
+   "or_low": 25948.45
   },
   "^NSEBANK": {
-   "price": 64552.9,
-   "price_time": "15:41:01",
-   "prev_close": 64295.9,
-   "chg_pct": 0.4
+   "price": 64186.9,
+   "price_time": "13:05:18",
+   "prev_close": 64391.65,
+   "chg_pct": -0.32,
+   "day_open": 64455.65,
+   "day_high": 64840.0,
+   "day_low": 63950.05,
+   "or_high": 64840.0,
+   "or_low": 64404.85
   },
   "DLF": {
-   "price": 798.8,
-   "price_time": "15:39:06",
-   "prev_close": 788.5,
-   "chg_pct": 1.31
+   "price": 803.8,
+   "price_time": "13:05:15",
+   "prev_close": 799.8,
+   "chg_pct": 0.5,
+   "day_open": 801.25,
+   "day_high": 804.1,
+   "day_low": 793.4,
+   "or_high": 801.35,
+   "or_low": 795.2
   },
   "ASIANPAINT": {
-   "price": 2616.6,
-   "price_time": "15:39:06",
-   "prev_close": 2572.7,
-   "chg_pct": 1.71
+   "price": 2616.0,
+   "price_time": "13:05:17",
+   "prev_close": 2628.7,
+   "chg_pct": -0.48,
+   "day_open": 2630.0,
+   "day_high": 2633.8,
+   "day_low": 2603.9,
+   "or_high": 2633.8,
+   "or_low": 2618.9
   },
   "CUMMINSIND": {
-   "price": 4251.0,
-   "price_time": "15:39:06",
-   "prev_close": 4227.9,
-   "chg_pct": 0.55
+   "price": 4280.9,
+   "price_time": "13:05:10",
+   "prev_close": 4241.0,
+   "chg_pct": 0.94,
+   "day_open": 4250.0,
+   "day_high": 4301.2,
+   "day_low": 4230.3,
+   "or_high": 4299.6,
+   "or_low": 4250.0
   },
   "IDFCFIRSTB": {
-   "price": 83.83,
-   "price_time": "15:39:06",
-   "prev_close": 83.49,
-   "chg_pct": 0.41
+   "price": 82.4,
+   "price_time": "13:05:09",
+   "prev_close": 83.44,
+   "chg_pct": -1.25,
+   "day_open": 83.5,
+   "day_high": 83.85,
+   "day_low": 81.93,
+   "or_high": 83.85,
+   "or_low": 83.24
   },
   "ITC": {
-   "price": 305.5,
-   "price_time": "15:39:06",
-   "prev_close": 301.1,
-   "chg_pct": 1.46
+   "price": 298.55,
+   "price_time": "13:05:15",
+   "prev_close": 300.6,
+   "chg_pct": -0.68,
+   "day_open": 302.0,
+   "day_high": 302.3,
+   "day_low": 297.05,
+   "or_high": 302.3,
+   "or_low": 300.4
   },
   "NTPC": {
-   "price": 318.2,
-   "price_time": "15:39:06",
-   "prev_close": 313.55,
-   "chg_pct": 1.48
+   "price": 319.5,
+   "price_time": "13:05:15",
+   "prev_close": 319.0,
+   "chg_pct": 0.16,
+   "day_open": 320.35,
+   "day_high": 320.5,
+   "day_low": 317.05,
+   "or_high": 320.35,
+   "or_low": 318.0
   },
   "RELIANCE": {
-   "price": 1284.7,
-   "price_time": "15:39:06",
-   "prev_close": 1278.8,
-   "chg_pct": 0.46
+   "price": 1275.8,
+   "price_time": "13:05:19",
+   "prev_close": 1283.7,
+   "chg_pct": -0.62,
+   "day_open": 1286.0,
+   "day_high": 1289.5,
+   "day_low": 1271.0,
+   "or_high": 1289.5,
+   "or_low": 1280.0
   },
   "HDFCBANK": {
-   "price": 867.65,
-   "price_time": "15:39:07",
-   "prev_close": 854.0,
-   "chg_pct": 1.6
+   "price": 879.5,
+   "price_time": "13:05:18",
+   "prev_close": 875.0,
+   "chg_pct": 0.51,
+   "day_open": 877.0,
+   "day_high": 886.1,
+   "day_low": 874.1,
+   "or_high": 886.1,
+   "or_low": 876.05
   },
   "ICICIBANK": {
-   "price": 1674.0,
-   "price_time": "15:39:06",
-   "prev_close": 1660.0,
-   "chg_pct": 0.84
+   "price": 1669.1,
+   "price_time": "13:05:18",
+   "prev_close": 1678.4,
+   "chg_pct": -0.55,
+   "day_open": 1677.9,
+   "day_high": 1682.9,
+   "day_low": 1656.0,
+   "or_high": 1682.9,
+   "or_low": 1674.2
   },
   "SBIN": {
-   "price": 1141.0,
-   "price_time": "15:39:07",
-   "prev_close": 1130.5,
-   "chg_pct": 0.93
+   "price": 1124.2,
+   "price_time": "13:05:17",
+   "prev_close": 1127.1,
+   "chg_pct": -0.26,
+   "day_open": 1124.0,
+   "day_high": 1128.2,
+   "day_low": 1117.6,
+   "or_high": 1128.2,
+   "or_low": 1123.0
   },
   "AXISBANK": {
-   "price": 1467.5,
-   "price_time": "15:39:06",
-   "prev_close": 1424.0,
-   "chg_pct": 3.05
+   "price": 1466.7,
+   "price_time": "13:05:15",
+   "prev_close": 1462.9,
+   "chg_pct": 0.26,
+   "day_open": 1455.2,
+   "day_high": 1478.9,
+   "day_low": 1452.1,
+   "or_high": 1478.9,
+   "or_low": 1455.2
   },
   "KOTAKBANK": {
-   "price": 520.5,
-   "price_time": "15:39:06",
-   "prev_close": 510.0,
-   "chg_pct": 2.06
+   "price": 513.8,
+   "price_time": "13:05:17",
+   "prev_close": 522.4,
+   "chg_pct": -1.65,
+   "day_open": 524.0,
+   "day_high": 524.0,
+   "day_low": 513.2,
+   "or_high": 524.0,
+   "or_low": 519.6
   },
   "BAJFINANCE": {
-   "price": 1096.0,
-   "price_time": "15:39:06",
-   "prev_close": 1073.4,
-   "chg_pct": 2.11
+   "price": 1094.4,
+   "price_time": "13:05:14",
+   "prev_close": 1103.5,
+   "chg_pct": -0.82,
+   "day_open": 1109.0,
+   "day_high": 1110.9,
+   "day_low": 1090.0,
+   "or_high": 1110.9,
+   "or_low": 1104.4
   },
   "SHRIRAMFIN": {
-   "price": 905.85,
-   "price_time": "15:39:06",
-   "prev_close": 900.0,
-   "chg_pct": 0.65
+   "price": 895.05,
+   "price_time": "13:05:17",
+   "prev_close": 898.0,
+   "chg_pct": -0.33,
+   "day_open": 897.8,
+   "day_high": 909.8,
+   "day_low": 890.0,
+   "or_high": 909.8,
+   "or_low": 897.8
   },
   "TCS": {
-   "price": 2646.6,
-   "price_time": "15:39:06",
-   "prev_close": 2670.1,
-   "chg_pct": -0.88
+   "price": 2669.5,
+   "price_time": "13:05:17",
+   "prev_close": 2614.5,
+   "chg_pct": 2.1,
+   "day_open": 2637.0,
+   "day_high": 2671.8,
+   "day_low": 2598.6,
+   "or_high": 2645.5,
+   "or_low": 2598.6
   },
   "INFY": {
-   "price": 1204.0,
-   "price_time": "15:39:06",
-   "prev_close": 1228.0,
-   "chg_pct": -1.95
+   "price": 1182.7,
+   "price_time": "13:05:14",
+   "prev_close": 1189.2,
+   "chg_pct": -0.55,
+   "day_open": 1184.0,
+   "day_high": 1187.0,
+   "day_low": 1165.2,
+   "or_high": 1184.0,
+   "or_low": 1165.2
   },
   "HCLTECH": {
-   "price": 1536.1,
-   "price_time": "15:39:06",
-   "prev_close": 1556.5,
-   "chg_pct": -1.31
+   "price": 1536.5,
+   "price_time": "13:05:19",
+   "prev_close": 1521.0,
+   "chg_pct": 1.02,
+   "day_open": 1536.6,
+   "day_high": 1545.1,
+   "day_low": 1506.0,
+   "or_high": 1545.1,
+   "or_low": 1510.0
   },
   "WIPRO": {
-   "price": 197.74,
-   "price_time": "15:39:06",
-   "prev_close": 200.03,
-   "chg_pct": -1.14
+   "price": 196.9,
+   "price_time": "13:05:17",
+   "prev_close": 196.2,
+   "chg_pct": 0.36,
+   "day_open": 196.35,
+   "day_high": 197.3,
+   "day_low": 194.01,
+   "or_high": 196.89,
+   "or_low": 195.0
   },
   "TECHM": {
-   "price": 955.5,
-   "price_time": "15:39:06",
-   "prev_close": 947.8,
-   "chg_pct": 0.81
+   "price": 970.25,
+   "price_time": "13:05:20",
+   "prev_close": 949.0,
+   "chg_pct": 2.24,
+   "day_open": 956.7,
+   "day_high": 978.65,
+   "day_low": 950.4,
+   "or_high": 978.65,
+   "or_low": 956.7
   },
   "LT": {
-   "price": 4163.5,
-   "price_time": "15:39:06",
-   "prev_close": 4113.0,
-   "chg_pct": 1.23
+   "price": 4225.9,
+   "price_time": "13:05:19",
+   "prev_close": 4175.5,
+   "chg_pct": 1.21,
+   "day_open": 4212.4,
+   "day_high": 4228.8,
+   "day_low": 4162.1,
+   "or_high": 4215.4,
+   "or_low": 4186.0
   },
   "BHARTIARTL": {
-   "price": 2024.0,
-   "price_time": "15:39:06",
-   "prev_close": 2000.0,
-   "chg_pct": 1.2
+   "price": 2017.9,
+   "price_time": "13:05:19",
+   "prev_close": 2016.3,
+   "chg_pct": 0.08,
+   "day_open": 2021.3,
+   "day_high": 2043.8,
+   "day_low": 2006.7,
+   "or_high": 2043.8,
+   "or_low": 2021.3
   },
   "HINDUNILVR": {
-   "price": 2198.8,
-   "price_time": "15:39:06",
-   "prev_close": 2220.0,
-   "chg_pct": -0.95
+   "price": 2180.0,
+   "price_time": "13:05:20",
+   "prev_close": 2184.8,
+   "chg_pct": -0.22,
+   "day_open": 2200.0,
+   "day_high": 2201.1,
+   "day_low": 2175.5,
+   "or_high": 2201.1,
+   "or_low": 2184.5
   },
   "TITAN": {
-   "price": 4811.8,
-   "price_time": "15:39:06",
-   "prev_close": 4813.7,
-   "chg_pct": -0.04
+   "price": 4785.0,
+   "price_time": "13:05:17",
+   "prev_close": 4769.2,
+   "chg_pct": 0.33,
+   "day_open": 4812.6,
+   "day_high": 4838.0,
+   "day_low": 4782.0,
+   "or_high": 4838.0,
+   "or_low": 4800.0
   },
   "MARUTI": {
-   "price": 13750.0,
-   "price_time": "15:39:06",
-   "prev_close": 13659.0,
-   "chg_pct": 0.67
+   "price": 13728.0,
+   "price_time": "13:05:16",
+   "prev_close": 13655.0,
+   "chg_pct": 0.53,
+   "day_open": 13704.0,
+   "day_high": 13847.0,
+   "day_low": 13600.0,
+   "or_high": 13847.0,
+   "or_low": 13670.0
   },
   "M&M": {
-   "price": 3480.0,
-   "price_time": "15:39:06",
-   "prev_close": 3406.0,
-   "chg_pct": 2.17
+   "price": 3507.0,
+   "price_time": "13:05:19",
+   "prev_close": 3525.0,
+   "chg_pct": -0.51,
+   "day_open": 3510.0,
+   "day_high": 3528.6,
+   "day_low": 3473.3,
+   "or_high": 3528.6,
+   "or_low": 3493.5
   },
   "TMPV": {
-   "price": 266.65,
-   "price_time": "15:39:06",
-   "prev_close": 258.0,
-   "chg_pct": 3.35
+   "price": 262.75,
+   "price_time": "13:05:17",
+   "prev_close": 262.8,
+   "chg_pct": -0.02,
+   "day_open": 263.8,
+   "day_high": 265.2,
+   "day_low": 259.8,
+   "or_high": 265.2,
+   "or_low": 262.05
   },
   "BAJAJ-AUTO": {
-   "price": 10450.0,
-   "price_time": "15:39:06",
-   "prev_close": 10225.0,
-   "chg_pct": 2.2
+   "price": 10845.0,
+   "price_time": "13:05:15",
+   "prev_close": 10633.0,
+   "chg_pct": 1.99,
+   "day_open": 10630.0,
+   "day_high": 10859.0,
+   "day_low": 10567.0,
+   "or_high": 10678.0,
+   "or_low": 10576.0
   },
   "SUNPHARMA": {
-   "price": 1927.0,
-   "price_time": "15:39:06",
-   "prev_close": 1918.0,
-   "chg_pct": 0.47
+   "price": 2010.0,
+   "price_time": "13:05:19",
+   "prev_close": 1991.0,
+   "chg_pct": 0.95,
+   "day_open": 2003.6,
+   "day_high": 2012.0,
+   "day_low": 1977.7,
+   "or_high": 2008.1,
+   "or_low": 1988.8
   },
   "CIPLA": {
-   "price": 1496.0,
-   "price_time": "15:39:06",
-   "prev_close": 1492.0,
-   "chg_pct": 0.27
+   "price": 1519.0,
+   "price_time": "13:05:20",
+   "prev_close": 1508.5,
+   "chg_pct": 0.7,
+   "day_open": 1516.9,
+   "day_high": 1519.0,
+   "day_low": 1499.0,
+   "or_high": 1518.4,
+   "or_low": 1503.3
   },
   "DRREDDY": {
-   "price": 1367.8,
-   "price_time": "15:39:06",
-   "prev_close": 1417.0,
-   "chg_pct": -3.47
+   "price": 1376.5,
+   "price_time": "13:05:11",
+   "prev_close": 1372.6,
+   "chg_pct": 0.28,
+   "day_open": 1384.0,
+   "day_high": 1387.4,
+   "day_low": 1366.0,
+   "or_high": 1386.3,
+   "or_low": 1375.7
   },
   "TATASTEEL": {
-   "price": 161.3,
-   "price_time": "15:39:06",
-   "prev_close": 162.16,
-   "chg_pct": -0.53
+   "price": 161.24,
+   "price_time": "13:05:17",
+   "prev_close": 161.0,
+   "chg_pct": 0.15,
+   "day_open": 162.0,
+   "day_high": 162.0,
+   "day_low": 159.97,
+   "or_high": 162.0,
+   "or_low": 160.5
   },
   "JSWSTEEL": {
-   "price": 1307.2,
-   "price_time": "15:39:06",
-   "prev_close": 1315.0,
-   "chg_pct": -0.59
+   "price": 1315.1,
+   "price_time": "13:05:16",
+   "prev_close": 1309.2,
+   "chg_pct": 0.45,
+   "day_open": 1313.0,
+   "day_high": 1316.3,
+   "day_low": 1295.3,
+   "or_high": 1315.0,
+   "or_low": 1298.7
   },
   "HINDALCO": {
-   "price": 905.45,
-   "price_time": "15:39:06",
-   "prev_close": 910.4,
-   "chg_pct": -0.54
+   "price": 926.55,
+   "price_time": "13:05:20",
+   "prev_close": 924.7,
+   "chg_pct": 0.2,
+   "day_open": 918.2,
+   "day_high": 928.85,
+   "day_low": 912.3,
+   "or_high": 921.95,
+   "or_low": 912.3
   },
   "VEDL": {
-   "price": 233.99,
-   "price_time": "15:39:06",
-   "prev_close": 237.27,
-   "chg_pct": -1.38
+   "price": 231.3,
+   "price_time": "13:05:17",
+   "prev_close": 234.17,
+   "chg_pct": -1.23,
+   "day_open": 233.35,
+   "day_high": 233.35,
+   "day_low": 229.0,
+   "or_high": 233.35,
+   "or_low": 230.55
   },
   "COALINDIA": {
-   "price": 389.55,
-   "price_time": "15:39:06",
-   "prev_close": 385.9,
-   "chg_pct": 0.95
+   "price": 388.15,
+   "price_time": "13:05:20",
+   "prev_close": 387.75,
+   "chg_pct": 0.1,
+   "day_open": 387.7,
+   "day_high": 388.8,
+   "day_low": 384.9,
+   "or_high": 388.05,
+   "or_low": 385.2
   },
   "ONGC": {
-   "price": 219.29,
-   "price_time": "15:39:06",
-   "prev_close": 221.4,
-   "chg_pct": -0.95
+   "price": 218.79,
+   "price_time": "13:05:20",
+   "prev_close": 220.0,
+   "chg_pct": -0.55,
+   "day_open": 219.55,
+   "day_high": 219.6,
+   "day_low": 218.16,
+   "or_high": 219.6,
+   "or_low": 218.3
   },
   "POWERGRID": {
-   "price": 265.45,
-   "price_time": "15:39:06",
-   "prev_close": 263.9,
-   "chg_pct": 0.59
+   "price": 264.65,
+   "price_time": "13:05:16",
+   "prev_close": 268.25,
+   "chg_pct": -1.34,
+   "day_open": 268.0,
+   "day_high": 268.0,
+   "day_low": 264.0,
+   "or_high": 268.0,
+   "or_low": 265.3
   },
   "ADANIENT": {
-   "price": 2475.4,
-   "price_time": "15:39:06",
-   "prev_close": 2512.7,
-   "chg_pct": -1.48
+   "price": 2468.7,
+   "price_time": "13:05:20",
+   "prev_close": 2466.0,
+   "chg_pct": 0.11,
+   "day_open": 2486.2,
+   "day_high": 2489.0,
+   "day_low": 2458.7,
+   "or_high": 2489.0,
+   "or_low": 2468.1
   },
   "ADANIPORTS": {
-   "price": 1872.6,
-   "price_time": "15:39:06",
-   "prev_close": 1882.8,
-   "chg_pct": -0.54
+   "price": 1842.3,
+   "price_time": "13:05:20",
+   "prev_close": 1862.5,
+   "chg_pct": -1.08,
+   "day_open": 1870.2,
+   "day_high": 1878.6,
+   "day_low": 1838.5,
+   "or_high": 1878.6,
+   "or_low": 1857.5
   },
   "ULTRACEMCO": {
-   "price": 12200.0,
-   "price_time": "15:39:06",
-   "prev_close": 12215.0,
-   "chg_pct": -0.12
+   "price": 12282.0,
+   "price_time": "13:05:20",
+   "prev_close": 12220.0,
+   "chg_pct": 0.51,
+   "day_open": 12395.0,
+   "day_high": 12396.0,
+   "day_low": 12133.0,
+   "or_high": 12396.0,
+   "or_low": 12230.0
   },
   "BEL": {
-   "price": 421.0,
-   "price_time": "15:39:07",
-   "prev_close": 419.3,
-   "chg_pct": 0.41
+   "price": 423.0,
+   "price_time": "13:05:20",
+   "prev_close": 424.4,
+   "chg_pct": -0.33,
+   "day_open": 424.45,
+   "day_high": 424.5,
+   "day_low": 418.8,
+   "or_high": 424.5,
+   "or_low": 419.9
   },
   "HAL": {
-   "price": 5484.5,
-   "price_time": "15:39:06",
-   "prev_close": 5475.0,
-   "chg_pct": 0.17
+   "price": 5462.0,
+   "price_time": "13:05:21",
+   "prev_close": 5490.5,
+   "chg_pct": -0.52,
+   "day_open": 5499.0,
+   "day_high": 5499.0,
+   "day_low": 5395.0,
+   "or_high": 5499.0,
+   "or_low": 5445.0
   },
   "TRENT": {
-   "price": 3225.0,
-   "price_time": "15:39:06",
-   "prev_close": 3245.7,
-   "chg_pct": -0.64
+   "price": 3173.3,
+   "price_time": "13:05:20",
+   "prev_close": 3164.0,
+   "chg_pct": 0.29,
+   "day_open": 3194.2,
+   "day_high": 3203.7,
+   "day_low": 3121.7,
+   "or_high": 3203.7,
+   "or_low": 3165.8
   },
   "INDIGO": {
-   "price": 5820.0,
-   "price_time": "15:39:06",
-   "prev_close": 5664.0,
-   "chg_pct": 2.75
+   "price": 5776.0,
+   "price_time": "13:05:20",
+   "prev_close": 5742.0,
+   "chg_pct": 0.59,
+   "day_open": 5779.5,
+   "day_high": 5792.5,
+   "day_low": 5729.0,
+   "or_high": 5792.5,
+   "or_low": 5742.5
   },
   "ZYDUSLIFE": {
-   "price": 1254.9,
-   "price_time": "15:39:06",
-   "prev_close": 1249.0,
-   "chg_pct": 0.47
+   "price": 1257.2,
+   "price_time": "13:05:17",
+   "prev_close": 1254.6,
+   "chg_pct": 0.21,
+   "day_open": 1265.8,
+   "day_high": 1265.8,
+   "day_low": 1248.4,
+   "or_high": 1265.8,
+   "or_low": 1253.3
   }
  },
  "type": "eod"
